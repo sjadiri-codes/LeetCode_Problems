@@ -1,2 +1,18 @@
 # LeetCode_Problems
 My LeetCode solutions, documenting my progress in algorithms, data structures, and problem-solving.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0002-add-two-numbers](https://github.com/sjadiri-codes/LeetCode_Problems/tree/main/0002-add-two-numbers/) | Medium |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0002-add-two-numbers](https://github.com/sjadiri-codes/LeetCode_Problems/tree/main/0002-add-two-numbers/) | Medium |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0002-add-two-numbers](https://github.com/sjadiri-codes/LeetCode_Problems/tree/main/0002-add-two-numbers/) | Medium |
+<!---LeetCode Topics End-->
