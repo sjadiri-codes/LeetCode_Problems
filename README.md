@@ -28,4 +28,16 @@ My LeetCode solutions, documenting my progress in algorithms, data structures, a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sjadiri-codes/LeetCode_Problems/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0051-n-queens](https://github.com/sjadiri-codes/LeetCode_Problems/tree/main/0051-n-queens/) | Hard |
+## Backtracking
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0051-n-queens](https://github.com/sjadiri-codes/LeetCode_Problems/tree/main/0051-n-queens/) | Hard |
+## Algorithm X
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0051-n-queens](https://github.com/sjadiri-codes/LeetCode_Problems/tree/main/0051-n-queens/) | Hard |
 <!---LeetCode Topics End-->
