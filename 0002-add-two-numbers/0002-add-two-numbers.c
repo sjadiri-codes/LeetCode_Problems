@@ -45,9 +45,18 @@ struct ListNode* addTwoNumbers(struct ListNode* l1, struct ListNode* l2)
         l2 = l2->next;
         l1 = l1->next;
     }
-    while (l1)
+    while (l1 || l2)
     {
-        sum = l1->val + carry;
+        if (l1)
+        {
+            sum = l1->val + carry;
+            l1 = l1->next;
+        }
+        else
+        {
+            sum = l2->val + carry;
+            l2 = l2->next;
+        }
         if (sum > 9)
         {
             lstadd_back(&res, sum - 10);
@@ -58,22 +67,6 @@ struct ListNode* addTwoNumbers(struct ListNode* l1, struct ListNode* l2)
             lstadd_back(&res, sum);
             carry = 0;
         }
-        l1 = l1->next;
-    }
-    while (l2)
-    {
-        sum = l2->val + carry;
-        if (sum > 9)
-        {
-            lstadd_back(&res, sum - 10);
-            carry = 1;
-        }
-        else
-        {
-            lstadd_back(&res, sum);
-            carry = 0;
-        }
-        l2 = l2->next;
     }
     if (carry)
         lstadd_back(&res, carry);
