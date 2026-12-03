@@ -23,6 +23,7 @@ My LeetCode solutions, documenting my progress in algorithms, data structures, a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sjadiri-codes/LeetCode_Problems/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0006-zigzag-conversion](https://github.com/sjadiri-codes/LeetCode_Problems/tree/main/0006-zigzag-conversion/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
