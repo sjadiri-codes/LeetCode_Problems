@@ -32,6 +32,7 @@ My LeetCode solutions, documenting my progress in algorithms, data structures, a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0051-n-queens](https://github.com/sjadiri-codes/LeetCode_Problems/tree/main/0051-n-queens/) | Hard |
+| [0120-triangle](https://github.com/sjadiri-codes/LeetCode_Problems/tree/main/0120-triangle/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -40,4 +41,8 @@ My LeetCode solutions, documenting my progress in algorithms, data structures, a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0051-n-queens](https://github.com/sjadiri-codes/LeetCode_Problems/tree/main/0051-n-queens/) | Hard |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0120-triangle](https://github.com/sjadiri-codes/LeetCode_Problems/tree/main/0120-triangle/) | Medium |
 <!---LeetCode Topics End-->
