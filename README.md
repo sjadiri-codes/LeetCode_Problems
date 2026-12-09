@@ -31,11 +31,13 @@ My LeetCode solutions, documenting my progress in algorithms, data structures, a
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0039-combination-sum](https://github.com/sjadiri-codes/LeetCode_Problems/tree/main/0039-combination-sum/) | Medium |
 | [0051-n-queens](https://github.com/sjadiri-codes/LeetCode_Problems/tree/main/0051-n-queens/) | Hard |
 | [0120-triangle](https://github.com/sjadiri-codes/LeetCode_Problems/tree/main/0120-triangle/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0039-combination-sum](https://github.com/sjadiri-codes/LeetCode_Problems/tree/main/0039-combination-sum/) | Medium |
 | [0051-n-queens](https://github.com/sjadiri-codes/LeetCode_Problems/tree/main/0051-n-queens/) | Hard |
 ## Algorithm X
 | Problem Name | Difficulty |
