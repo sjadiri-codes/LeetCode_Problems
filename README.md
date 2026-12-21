@@ -26,6 +26,7 @@ My LeetCode solutions, documenting my progress in algorithms, data structures, a
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sjadiri-codes/LeetCode_Problems/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0006-zigzag-conversion](https://github.com/sjadiri-codes/LeetCode_Problems/tree/main/0006-zigzag-conversion/) | Medium |
+| [0008-string-to-integer-atoi](https://github.com/sjadiri-codes/LeetCode_Problems/tree/main/0008-string-to-integer-atoi/) | Medium |
 | [0564-find-the-closest-palindrome](https://github.com/sjadiri-codes/LeetCode_Problems/tree/main/0564-find-the-closest-palindrome/) | Hard |
 ## Sliding Window
 | Problem Name | Difficulty |
