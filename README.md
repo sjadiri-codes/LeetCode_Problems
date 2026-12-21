@@ -11,6 +11,7 @@ My LeetCode solutions, documenting my progress in algorithms, data structures, a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/sjadiri-codes/LeetCode_Problems/tree/main/0002-add-two-numbers/) | Medium |
+| [0007-reverse-integer](https://github.com/sjadiri-codes/LeetCode_Problems/tree/main/0007-reverse-integer/) | Medium |
 | [0564-find-the-closest-palindrome](https://github.com/sjadiri-codes/LeetCode_Problems/tree/main/0564-find-the-closest-palindrome/) | Hard |
 ## Recursion
 | Problem Name | Difficulty |
