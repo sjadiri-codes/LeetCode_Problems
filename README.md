@@ -38,6 +38,7 @@ My LeetCode solutions, documenting my progress in algorithms, data structures, a
 | [0039-combination-sum](https://github.com/sjadiri-codes/LeetCode_Problems/tree/main/0039-combination-sum/) | Medium |
 | [0051-n-queens](https://github.com/sjadiri-codes/LeetCode_Problems/tree/main/0051-n-queens/) | Hard |
 | [0120-triangle](https://github.com/sjadiri-codes/LeetCode_Problems/tree/main/0120-triangle/) | Medium |
+| [0238-product-of-array-except-self](https://github.com/sjadiri-codes/LeetCode_Problems/tree/main/0238-product-of-array-except-self/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -51,4 +52,8 @@ My LeetCode solutions, documenting my progress in algorithms, data structures, a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0120-triangle](https://github.com/sjadiri-codes/LeetCode_Problems/tree/main/0120-triangle/) | Medium |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0238-product-of-array-except-self](https://github.com/sjadiri-codes/LeetCode_Problems/tree/main/0238-product-of-array-except-self/) | Medium |
 <!---LeetCode Topics End-->
